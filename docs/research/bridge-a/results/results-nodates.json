@@ -1,0 +1,982 @@
+{
+ "population": {
+  "projects": 16992,
+  "buyers": 6692,
+  "value_bn": 132.24,
+  "records": 6783834
+ },
+ "counts": {
+  "contract:L1_contract_no": 1,
+  "contract:L1_lost_flag": 4,
+  "contract:contract_no_without_pnrr_word": 1,
+  "contract:flag_col": 266474,
+  "contract:flagged": 16934,
+  "contract:pnrr_text": 43,
+  "contract:pnrr_text_unflagged": 13,
+  "contract:records": 721749,
+  "direct:L1_component": 215,
+  "direct:L1_contract_no": 233,
+  "direct:L1_lost_flag": 1666,
+  "direct:L1_measure": 286,
+  "direct:L1_only_project": 33931,
+  "direct:contract_no_without_pnrr_word": 155,
+  "direct:flag_col": 4779331,
+  "direct:flagged": 173074,
+  "direct:pnrr_text": 89043,
+  "direct:pnrr_text_unflagged": 9576,
+  "direct:records": 6062085
+ },
+ "all|L1|both": {
+  "value_share": 0.0751,
+  "project_share": 0.1824,
+  "projects": 16992,
+  "covered": 3099,
+  "value_bn": 132.24
+ },
+ "all|L1|contract": {
+  "value_share": 0.0,
+  "project_share": 0.0001,
+  "projects": 16992,
+  "covered": 1,
+  "value_bn": 132.24
+ },
+ "all|L1|direct": {
+  "value_share": 0.0751,
+  "project_share": 0.1823,
+  "projects": 16992,
+  "covered": 3098,
+  "value_bn": 132.24
+ },
+ "all|L1+L2|both": {
+  "value_share": 0.8731,
+  "project_share": 0.8383,
+  "projects": 16992,
+  "covered": 14244,
+  "value_bn": 132.24
+ },
+ "all|L1+L2|contract": {
+  "value_share": 0.0,
+  "project_share": 0.0001,
+  "projects": 16992,
+  "covered": 1,
+  "value_bn": 132.24
+ },
+ "all|L1+L2|direct": {
+  "value_share": 0.8731,
+  "project_share": 0.8383,
+  "projects": 16992,
+  "covered": 14244,
+  "value_bn": 132.24
+ },
+ "all|L1+L2+L3|both": {
+  "value_share": 0.9986,
+  "project_share": 0.9956,
+  "projects": 16992,
+  "covered": 16917,
+  "value_bn": 132.24
+ },
+ "all|L1+L2+L3|contract": {
+  "value_share": 0.9756,
+  "project_share": 0.7633,
+  "projects": 16992,
+  "covered": 12970,
+  "value_bn": 132.24
+ },
+ "all|L1+L2+L3|direct": {
+  "value_share": 0.9982,
+  "project_share": 0.995,
+  "projects": 16992,
+  "covered": 16907,
+  "value_bn": 132.24
+ },
+ "all|L1_if_unflagged_allowed|both": {
+  "value_share": 0.0917,
+  "project_share": 0.2139,
+  "projects": 16992,
+  "covered": 3635,
+  "value_bn": 132.24
+ },
+ "all|L1_if_unflagged_allowed|contract": {
+  "value_share": 0.0013,
+  "project_share": 0.0002,
+  "projects": 16992,
+  "covered": 3,
+  "value_bn": 132.24
+ },
+ "all|L1_if_unflagged_allowed|direct": {
+  "value_share": 0.0916,
+  "project_share": 0.2139,
+  "projects": 16992,
+  "covered": 3634,
+  "value_bn": 132.24
+ },
+ "uat|L1|both": {
+  "value_share": 0.0478,
+  "project_share": 0.0402,
+  "projects": 12088,
+  "covered": 486,
+  "value_bn": 47.97
+ },
+ "uat|L1|contract": {
+  "value_share": 0.0001,
+  "project_share": 0.0001,
+  "projects": 12088,
+  "covered": 1,
+  "value_bn": 47.97
+ },
+ "uat|L1|direct": {
+  "value_share": 0.0476,
+  "project_share": 0.0401,
+  "projects": 12088,
+  "covered": 485,
+  "value_bn": 47.97
+ },
+ "uat|L1+L2|both": {
+  "value_share": 0.8883,
+  "project_share": 0.8508,
+  "projects": 12088,
+  "covered": 10285,
+  "value_bn": 47.97
+ },
+ "uat|L1+L2|contract": {
+  "value_share": 0.0001,
+  "project_share": 0.0001,
+  "projects": 12088,
+  "covered": 1,
+  "value_bn": 47.97
+ },
+ "uat|L1+L2|direct": {
+  "value_share": 0.8883,
+  "project_share": 0.8508,
+  "projects": 12088,
+  "covered": 10285,
+  "value_bn": 47.97
+ },
+ "uat|L1+L2+L3|both": {
+  "value_share": 1.0,
+  "project_share": 1.0,
+  "projects": 12088,
+  "covered": 12088,
+  "value_bn": 47.97
+ },
+ "uat|L1+L2+L3|contract": {
+  "value_share": 0.9923,
+  "project_share": 0.9523,
+  "projects": 12088,
+  "covered": 11512,
+  "value_bn": 47.97
+ },
+ "uat|L1+L2+L3|direct": {
+  "value_share": 1.0,
+  "project_share": 1.0,
+  "projects": 12088,
+  "covered": 12088,
+  "value_bn": 47.97
+ },
+ "uat|L1_if_unflagged_allowed|both": {
+  "value_share": 0.0855,
+  "project_share": 0.0737,
+  "projects": 12088,
+  "covered": 891,
+  "value_bn": 47.97
+ },
+ "uat|L1_if_unflagged_allowed|contract": {
+  "value_share": 0.0001,
+  "project_share": 0.0001,
+  "projects": 12088,
+  "covered": 1,
+  "value_bn": 47.97
+ },
+ "uat|L1_if_unflagged_allowed|direct": {
+  "value_share": 0.0854,
+  "project_share": 0.0736,
+  "projects": 12088,
+  "covered": 890,
+  "value_bn": 47.97
+ },
+ "non_uat|L1|both": {
+  "value_share": 0.0907,
+  "project_share": 0.5328,
+  "projects": 4904,
+  "covered": 2613,
+  "value_bn": 84.27
+ },
+ "non_uat|L1|contract": {
+  "value_share": 0.0,
+  "project_share": 0.0,
+  "projects": 4904,
+  "covered": 0,
+  "value_bn": 84.27
+ },
+ "non_uat|L1|direct": {
+  "value_share": 0.0907,
+  "project_share": 0.5328,
+  "projects": 4904,
+  "covered": 2613,
+  "value_bn": 84.27
+ },
+ "non_uat|L1+L2|both": {
+  "value_share": 0.8645,
+  "project_share": 0.8073,
+  "projects": 4904,
+  "covered": 3959,
+  "value_bn": 84.27
+ },
+ "non_uat|L1+L2|contract": {
+  "value_share": 0.0,
+  "project_share": 0.0,
+  "projects": 4904,
+  "covered": 0,
+  "value_bn": 84.27
+ },
+ "non_uat|L1+L2|direct": {
+  "value_share": 0.8645,
+  "project_share": 0.8073,
+  "projects": 4904,
+  "covered": 3959,
+  "value_bn": 84.27
+ },
+ "non_uat|L1+L2+L3|both": {
+  "value_share": 0.9977,
+  "project_share": 0.9847,
+  "projects": 4904,
+  "covered": 4829,
+  "value_bn": 84.27
+ },
+ "non_uat|L1+L2+L3|contract": {
+  "value_share": 0.9661,
+  "project_share": 0.2973,
+  "projects": 4904,
+  "covered": 1458,
+  "value_bn": 84.27
+ },
+ "non_uat|L1+L2+L3|direct": {
+  "value_share": 0.9972,
+  "project_share": 0.9827,
+  "projects": 4904,
+  "covered": 4819,
+  "value_bn": 84.27
+ },
+ "non_uat|L1_if_unflagged_allowed|both": {
+  "value_share": 0.0952,
+  "project_share": 0.5595,
+  "projects": 4904,
+  "covered": 2744,
+  "value_bn": 84.27
+ },
+ "non_uat|L1_if_unflagged_allowed|contract": {
+  "value_share": 0.0019,
+  "project_share": 0.0004,
+  "projects": 4904,
+  "covered": 2,
+  "value_bn": 84.27
+ },
+ "non_uat|L1_if_unflagged_allowed|direct": {
+  "value_share": 0.0952,
+  "project_share": 0.5595,
+  "projects": 4904,
+  "covered": 2744,
+  "value_bn": 84.27
+ },
+ "by_measure": {
+  "C4-I3": {
+   "value_bn": 26.3,
+   "projects": 13,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C5-I1": {
+   "value_bn": 16.49,
+   "projects": 1362,
+   "l1_value_share": 0.024,
+   "l1_projects": 31
+  },
+  "C4-I1": {
+   "value_bn": 15.8,
+   "projects": 9,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C10-I1": {
+   "value_bn": 6.31,
+   "projects": 1505,
+   "l1_value_share": 0.041,
+   "l1_projects": 147
+  },
+  "C12-I2": {
+   "value_bn": 4.13,
+   "projects": 161,
+   "l1_value_share": 0.066,
+   "l1_projects": 16
+  },
+  "C10-I3": {
+   "value_bn": 3.89,
+   "projects": 1802,
+   "l1_value_share": 0.067,
+   "l1_projects": 115
+  },
+  "C15-I11": {
+   "value_bn": 3.07,
+   "projects": 2513,
+   "l1_value_share": 0.003,
+   "l1_projects": 6
+  },
+  "C15-I9": {
+   "value_bn": 3.02,
+   "projects": 3558,
+   "l1_value_share": 0.081,
+   "l1_projects": 535
+  },
+  "C15-I10": {
+   "value_bn": 2.91,
+   "projects": 78,
+   "l1_value_share": 0.031,
+   "l1_projects": 3
+  },
+  "C7-I1": {
+   "value_bn": 2.24,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C15-I4": {
+   "value_bn": 2.13,
+   "projects": 2318,
+   "l1_value_share": 0.75,
+   "l1_projects": 1775
+  },
+  "C3-I1": {
+   "value_bn": 2.02,
+   "projects": 411,
+   "l1_value_share": 0.114,
+   "l1_projects": 45
+  },
+  "C9-I21": {
+   "value_bn": 2.0,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C7-I3": {
+   "value_bn": 1.99,
+   "projects": 272,
+   "l1_value_share": 0.606,
+   "l1_projects": 152
+  },
+  "C9-I23": {
+   "value_bn": 1.97,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C15-I1": {
+   "value_bn": 1.96,
+   "projects": 119,
+   "l1_value_share": 0.022,
+   "l1_projects": 3
+  },
+  "C4-I2": {
+   "value_bn": 1.79,
+   "projects": 1,
+   "l1_value_share": 1.0,
+   "l1_projects": 1
+  },
+  "C10-I2": {
+   "value_bn": 1.74,
+   "projects": 162,
+   "l1_value_share": 0.085,
+   "l1_projects": 18
+  },
+  "C12-I3": {
+   "value_bn": 1.63,
+   "projects": 3,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C1-I1": {
+   "value_bn": 1.54,
+   "projects": 88,
+   "l1_value_share": 0.332,
+   "l1_projects": 18
+  },
+  "C9-I24": {
+   "value_bn": 1.48,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C7-I4": {
+   "value_bn": 1.45,
+   "projects": 25,
+   "l1_value_share": 0.082,
+   "l1_projects": 6
+  },
+  "C4-I5": {
+   "value_bn": 1.37,
+   "projects": 28,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C15-I17": {
+   "value_bn": 1.36,
+   "projects": 45,
+   "l1_value_share": 0.05,
+   "l1_projects": 4
+  },
+  "C9-I2": {
+   "value_bn": 1.32,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C8-I11": {
+   "value_bn": 1.31,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C6-I3": {
+   "value_bn": 1.28,
+   "projects": 2,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C15-I16": {
+   "value_bn": 1.16,
+   "projects": 52,
+   "l1_value_share": 0.209,
+   "l1_projects": 13
+  },
+  "C12-I4": {
+   "value_bn": 1.13,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C15-I6": {
+   "value_bn": 1.09,
+   "projects": 8,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C9-I4": {
+   "value_bn": 1.02,
+   "projects": 17,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C8-I2": {
+   "value_bn": 1.01,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C7-I17": {
+   "value_bn": 0.94,
+   "projects": 26,
+   "l1_value_share": 0.01,
+   "l1_projects": 3
+  },
+  "C12-I1": {
+   "value_bn": 0.88,
+   "projects": 146,
+   "l1_value_share": 0.12,
+   "l1_projects": 16
+  },
+  "C7-I12": {
+   "value_bn": 0.84,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C7-I2": {
+   "value_bn": 0.81,
+   "projects": 3,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C9-I8": {
+   "value_bn": 0.8,
+   "projects": 117,
+   "l1_value_share": 0.214,
+   "l1_projects": 25
+  },
+  "C7-I8": {
+   "value_bn": 0.66,
+   "projects": 3,
+   "l1_value_share": 0.487,
+   "l1_projects": 2
+  },
+  "C8-I3": {
+   "value_bn": 0.54,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C7-I6": {
+   "value_bn": 0.5,
+   "projects": 3,
+   "l1_value_share": 1.0,
+   "l1_projects": 3
+  },
+  "C1-I2": {
+   "value_bn": 0.46,
+   "projects": 31,
+   "l1_value_share": 0.305,
+   "l1_projects": 6
+  },
+  "C15-I14": {
+   "value_bn": 0.44,
+   "projects": 490,
+   "l1_value_share": 0.002,
+   "l1_projects": 2
+  },
+  "C10-I4": {
+   "value_bn": 0.39,
+   "projects": 423,
+   "l1_value_share": 0.09,
+   "l1_projects": 22
+  },
+  "C8-I10": {
+   "value_bn": 0.35,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C11-I1": {
+   "value_bn": 0.34,
+   "projects": 47,
+   "l1_value_share": 0.1,
+   "l1_projects": 9
+  },
+  "C13-I1": {
+   "value_bn": 0.34,
+   "projects": 138,
+   "l1_value_share": 0.131,
+   "l1_projects": 18
+  },
+  "C11-I2": {
+   "value_bn": 0.31,
+   "projects": 4,
+   "l1_value_share": 0.468,
+   "l1_projects": 1
+  },
+  "C9-I25": {
+   "value_bn": 0.3,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C13-I4": {
+   "value_bn": 0.3,
+   "projects": 43,
+   "l1_value_share": 0.17,
+   "l1_projects": 7
+  },
+  "C7-I5": {
+   "value_bn": 0.29,
+   "projects": 2,
+   "l1_value_share": 1.0,
+   "l1_projects": 2
+  },
+  "C15-I8": {
+   "value_bn": 0.27,
+   "projects": 14,
+   "l1_value_share": 0.047,
+   "l1_projects": 1
+  },
+  "C12-R3": {
+   "value_bn": 0.25,
+   "projects": 4,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C16-I5": {
+   "value_bn": 0.25,
+   "projects": 1,
+   "l1_value_share": 1.0,
+   "l1_projects": 1
+  },
+  "C7-I13": {
+   "value_bn": 0.22,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C1-I5": {
+   "value_bn": 0.21,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C8-I4": {
+   "value_bn": 0.2,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C1-I6": {
+   "value_bn": 0.18,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C3-I2": {
+   "value_bn": 0.18,
+   "projects": 44,
+   "l1_value_share": 0.099,
+   "l1_projects": 4
+  },
+  "C15-I18": {
+   "value_bn": 0.18,
+   "projects": 61,
+   "l1_value_share": 0.175,
+   "l1_projects": 12
+  },
+  "C13-I2": {
+   "value_bn": 0.16,
+   "projects": 82,
+   "l1_value_share": 0.258,
+   "l1_projects": 20
+  },
+  "C2-I5": {
+   "value_bn": 0.13,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C9-I5": {
+   "value_bn": 0.12,
+   "projects": 6,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C7-I16": {
+   "value_bn": 0.12,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C8-I9": {
+   "value_bn": 0.12,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C11-I4": {
+   "value_bn": 0.11,
+   "projects": 2,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C7-I19": {
+   "value_bn": 0.11,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C7-I14": {
+   "value_bn": 0.11,
+   "projects": 1,
+   "l1_value_share": 1.0,
+   "l1_projects": 1
+  },
+  "C14-R9": {
+   "value_bn": 0.11,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C2-I1": {
+   "value_bn": 0.1,
+   "projects": 49,
+   "l1_value_share": 0.105,
+   "l1_projects": 6
+  },
+  "C14-R2": {
+   "value_bn": 0.09,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C7-I18": {
+   "value_bn": 0.09,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C5-I4": {
+   "value_bn": 0.09,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C15-I2": {
+   "value_bn": 0.09,
+   "projects": 72,
+   "l1_value_share": 0.087,
+   "l1_projects": 6
+  },
+  "C14-R3": {
+   "value_bn": 0.08,
+   "projects": 3,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C9-R2": {
+   "value_bn": 0.08,
+   "projects": 2,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C3-I3": {
+   "value_bn": 0.08,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C16-I2": {
+   "value_bn": 0.08,
+   "projects": 6,
+   "l1_value_share": 0.179,
+   "l1_projects": 2
+  },
+  "C14-I5": {
+   "value_bn": 0.08,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C15-I3": {
+   "value_bn": 0.07,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C14-R1": {
+   "value_bn": 0.06,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C15-I13": {
+   "value_bn": 0.06,
+   "projects": 335,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C7-I10": {
+   "value_bn": 0.06,
+   "projects": 2,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C2-I4": {
+   "value_bn": 0.06,
+   "projects": 1,
+   "l1_value_share": 1.0,
+   "l1_projects": 1
+  },
+  "C7-R1": {
+   "value_bn": 0.06,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C11-R1": {
+   "value_bn": 0.06,
+   "projects": 44,
+   "l1_value_share": 0.207,
+   "l1_projects": 8
+  },
+  "C11-I5": {
+   "value_bn": 0.06,
+   "projects": 68,
+   "l1_value_share": 0.035,
+   "l1_projects": 15
+  },
+  "C9-I1": {
+   "value_bn": 0.05,
+   "projects": 6,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C8-I8": {
+   "value_bn": 0.05,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C9-I10": {
+   "value_bn": 0.04,
+   "projects": 8,
+   "l1_value_share": 0.249,
+   "l1_projects": 2
+  },
+  "C8-I1": {
+   "value_bn": 0.03,
+   "projects": 2,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C2-I3": {
+   "value_bn": 0.03,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C13-I3": {
+   "value_bn": 0.03,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C13-R2": {
+   "value_bn": 0.03,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C11-I6": {
+   "value_bn": 0.03,
+   "projects": 3,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C8-R6": {
+   "value_bn": 0.02,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C2-I2": {
+   "value_bn": 0.02,
+   "projects": 14,
+   "l1_value_share": 0.371,
+   "l1_projects": 6
+  },
+  "C9-I3": {
+   "value_bn": 0.02,
+   "projects": 21,
+   "l1_value_share": 0.016,
+   "l1_projects": 1
+  },
+  "C14-R8": {
+   "value_bn": 0.02,
+   "projects": 2,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C7-I9": {
+   "value_bn": 0.01,
+   "projects": 45,
+   "l1_value_share": 0.123,
+   "l1_projects": 5
+  },
+  "C13-R7": {
+   "value_bn": 0.01,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C13-R3": {
+   "value_bn": 0.01,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C7-I15": {
+   "value_bn": 0.01,
+   "projects": 1,
+   "l1_value_share": 1.0,
+   "l1_projects": 1
+  },
+  "C1-R2": {
+   "value_bn": 0.01,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C9-I9": {
+   "value_bn": 0.01,
+   "projects": 11,
+   "l1_value_share": 0.279,
+   "l1_projects": 3
+  },
+  "C11-I7": {
+   "value_bn": 0.01,
+   "projects": 5,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C2-R1": {
+   "value_bn": 0.01,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C16-I10": {
+   "value_bn": 0.01,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C4-R2": {
+   "value_bn": 0.01,
+   "projects": 2,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C11-R3": {
+   "value_bn": 0.01,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C14-R4": {
+   "value_bn": 0.01,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C7-I7": {
+   "value_bn": 0.0,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C8-I6": {
+   "value_bn": 0.0,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C4-R1": {
+   "value_bn": 0.0,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C13-R6": {
+   "value_bn": 0.0,
+   "projects": 1,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  },
+  "C5-R1": {
+   "value_bn": 0.0,
+   "projects": 2,
+   "l1_value_share": 0.0,
+   "l1_projects": 0
+  }
+ },
+ "by_start_year": {
+  "2020": 0.0,
+  "2021": 0.601,
+  "2022": 0.034,
+  "2023": 0.087,
+  "2024": 0.306,
+  "2025": 0.059,
+  "2026": 0.008
+ }
+}

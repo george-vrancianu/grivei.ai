@@ -1,0 +1,90 @@
+{
+ "counts": {
+  "contract:L1": 1854,
+  "contract:code_unknown_2014_20": 28,
+  "contract:lost_dates": 8,
+  "contract:lost_flag": 79,
+  "contract:smis_code": 1958,
+  "contract:smis_word": 2390,
+  "direct:L1": 2031,
+  "direct:code_unknown_2014_20": 2950,
+  "direct:lost_dates": 133,
+  "direct:lost_flag": 2749,
+  "direct:smis_code": 7842,
+  "direct:smis_word": 28378
+ },
+ "all|both": {
+  "projects": 17836,
+  "value_bn": 259.34,
+  "covered": 1421,
+  "value_share": 0.0967
+ },
+ "all|contract": {
+  "projects": 17836,
+  "value_bn": 259.34,
+  "covered": 702,
+  "value_share": 0.0649
+ },
+ "all|direct": {
+  "projects": 17836,
+  "value_bn": 259.34,
+  "covered": 863,
+  "value_share": 0.0417
+ },
+ "public_by_tip|both": {
+  "projects": 4315,
+  "value_bn": 77.47,
+  "covered": 659,
+  "value_share": 0.14
+ },
+ "public_by_tip|contract": {
+  "projects": 4315,
+  "value_bn": 77.47,
+  "covered": 377,
+  "value_share": 0.1066
+ },
+ "public_by_tip|direct": {
+  "projects": 4315,
+  "value_bn": 77.47,
+  "covered": 363,
+  "value_share": 0.0542
+ },
+ "by_prog": {
+  "POAT": {
+   "projects": 160,
+   "value_bn": 2.11,
+   "covered": 13,
+   "value_share": 0.1078
+  },
+  "POC": {
+   "projects": 3399,
+   "value_bn": 25.87,
+   "covered": 109,
+   "value_share": 0.0512
+  },
+  "POCA": {
+   "projects": 903,
+   "value_bn": 4.7,
+   "covered": 118,
+   "value_share": 0.1869
+  },
+  "POCU": {
+   "projects": 2947,
+   "value_bn": 33.39,
+   "covered": 95,
+   "value_share": 0.0215
+  },
+  "POIM": {
+   "projects": 2387,
+   "value_bn": 110.13,
+   "covered": 256,
+   "value_share": 0.0516
+  },
+  "POR": {
+   "projects": 8040,
+   "value_bn": 83.14,
+   "covered": 830,
+   "value_share": 0.1956
+  }
+ }
+}

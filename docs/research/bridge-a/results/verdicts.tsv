@@ -1,0 +1,191 @@
+id	verdict	reason
+1	OK	Record names the project's measure and subject matches the project.
+2	OK	Purchase subject fits the buyer's single PNRR project.
+3	OK	Purchase subject fits the buyer's single PNRR project.
+4	OK	Purchase subject fits the buyer's single PNRR project.
+5	OK	Record names the project's measure and subject matches the project.
+6	OK	Purchase subject fits the buyer's single PNRR project.
+7	OK	Component matches and subject (consulting/publicity/design) fits the project.
+8	OK	Purchase subject fits the buyer's single PNRR project.
+9	OK	Purchase subject fits the buyer's single PNRR project.
+10	OK	Purchase subject fits the buyer's single PNRR project.
+11	OK	Purchase subject fits the buyer's single PNRR project.
+12	OK	Record cites the project's financing contract number and subject fits.
+13	OK	Purchase subject fits the buyer's single PNRR project.
+14	OK	Purchase subject fits the buyer's single PNRR project.
+15	OK	Purchase subject fits the buyer's single PNRR project.
+16	OK	Purchase subject fits the buyer's single PNRR project.
+17	OK	Record cites the project's financing contract number and subject fits.
+18	OK	Purchase subject fits the buyer's single PNRR project.
+19	UNSURE	Title only cites a supplier offer number; no subject matter to compare with the project.
+20	OK	Purchase subject fits the buyer's single PNRR project.
+21	OK	Purchase subject fits the buyer's single PNRR project.
+22	OK	Purchase subject fits the buyer's single PNRR project.
+23	OK	Purchase subject fits the buyer's single PNRR project.
+24	OK	Purchase subject fits the buyer's single PNRR project.
+25	OK	Purchase subject fits the buyer's single PNRR project.
+26	OK	Component matches and subject (consulting/publicity/design) fits the project.
+27	OK	Record cites the project's financing contract number and subject fits.
+28	OK	Purchase subject fits the buyer's single PNRR project.
+29	OK	Purchase subject fits the buyer's single PNRR project.
+30	OK	Purchase subject fits the buyer's single PNRR project.
+31	OK	Record names the project's measure and subject matches the project.
+32	OK	Purchase subject fits the buyer's single PNRR project.
+33	OK	Purchase subject fits the buyer's single PNRR project.
+34	OK	Purchase subject fits the buyer's single PNRR project.
+35	OK	Purchase subject fits the buyer's single PNRR project.
+36	OK	Record names the project's measure and subject matches the project.
+37	OK	Purchase subject fits the buyer's single PNRR project.
+38	OK	Purchase subject fits the buyer's single PNRR project.
+39	OK	Component matches and subject (consulting/publicity/design) fits the project.
+40	OK	Purchase subject fits the buyer's single PNRR project.
+41	UNSURE	Generic event services; weak fit with a centre modernisation and equipping project.
+42	OK	Component matches and subject (consulting/publicity/design) fits the project.
+43	OK	Purchase subject fits the buyer's single PNRR project.
+44	OK	Purchase subject fits the buyer's single PNRR project.
+45	OK	Purchase subject fits the buyer's single PNRR project.
+46	OK	Purchase subject fits the buyer's single PNRR project.
+47	OK	Component matches and subject (consulting/publicity/design) fits the project.
+48	OK	Purchase subject fits the buyer's single PNRR project.
+49	UNSURE	"Generic ""study services"" in 2025; design for this project was already bought in 2023."
+50	OK	Record names the project's measure and subject matches the project.
+51	OK	Record cites the project's financing contract number and subject fits.
+52	OK	Record cites the project's financing contract number and subject fits.
+53	OK	Component matches and subject (consulting/publicity/design) fits the project.
+54	OK	Record names the project's measure and subject matches the project.
+55	OK	Record names the project's measure and subject matches the project.
+56	OK	Record names the project's measure and subject matches the project.
+57	OK	Purchase subject fits the buyer's single PNRR project.
+58	OK	Purchase subject fits the buyer's single PNRR project.
+59	OK	Purchase subject fits the buyer's single PNRR project.
+60	OK	Record names the project's measure and subject matches the project.
+61	OK	Purchase subject fits the buyer's single PNRR project.
+62	OK	Record names the project's measure and subject matches the project.
+63	OK	Purchase subject fits the buyer's single PNRR project.
+64	OK	Purchase subject fits the buyer's single PNRR project.
+65	OK	Record cites the project's financing contract number and subject fits.
+66	OK	Record cites the project's financing contract number and subject fits.
+67	OK	Purchase subject fits the buyer's single PNRR project.
+68	OK	Purchase subject fits the buyer's single PNRR project.
+69	OK	Purchase subject fits the buyer's single PNRR project.
+70	OK	Purchase subject fits the buyer's single PNRR project.
+71	OK	Purchase subject fits the buyer's single PNRR project.
+72	OK	Purchase subject fits the buyer's single PNRR project.
+73	OK	Purchase subject fits the buyer's single PNRR project.
+74	OK	Purchase subject fits the buyer's single PNRR project.
+75	OK	Purchase subject fits the buyer's single PNRR project.
+76	OK	Purchase subject fits the buyer's single PNRR project.
+77	OK	Purchase subject fits the buyer's single PNRR project.
+78	OK	Component matches and subject (consulting/publicity/design) fits the project.
+79	OK	Purchase subject fits the buyer's single PNRR project.
+80	OK	Purchase subject fits the buyer's single PNRR project.
+81	OK	Purchase subject fits the buyer's single PNRR project.
+82	OK	Purchase subject fits the buyer's single PNRR project.
+83	OK	Purchase subject fits the buyer's single PNRR project.
+84	OK	Purchase subject fits the buyer's single PNRR project.
+85	OK	Purchase subject fits the buyer's single PNRR project.
+86	OK	Component matches and subject (consulting/publicity/design) fits the project.
+87	UNSURE	120k RON schoolyard repair works; large for a PNRAS dropout project, could be other funding.
+88	OK	Record cites the project's financing contract number and subject fits.
+89	OK	Purchase subject fits the buyer's single PNRR project.
+90	OK	Purchase subject fits the buyer's single PNRR project.
+91	OK	Record cites the project's financing contract number and subject fits.
+92	OK	Purchase subject fits the buyer's single PNRR project.
+93	WRONG	Record is for a bike lane; linked project is a public-space video monitoring system.
+94	WRONG	EV charging points, but project is smart bus stops; likely a separate C10 charging project
+95	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+96	OK	Component matches sole buyer project of that component; subject consistent
+97	OK	C7-I3.3 hospital consultancy matches hospital digitalisation project
+98	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+99	OK	C16 REPowerEU Transelectrica, sole project, measure matches
+100	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+101	OK	Text cites the project financing contract number; subject consistent
+102	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+103	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+104	OK	Cites C10-I1.2 TIC project of Patarlagele, title matches
+105	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+106	OK	Text cites the project financing contract number; subject consistent
+107	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+108	OK	Text cites the project financing contract number; subject consistent
+109	OK	Text names matching measure/project; subject consistent
+110	UNSURE	Car purchase (Dacia Spring) is atypical for a PNRAS dropout-reduction school grant
+111	OK	Cites project code C2I1C0123000004 (O/0 typo)
+112	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+113	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+114	OK	Component matches sole buyer project of that component; subject consistent
+115	UNSURE	Field studies for C10 financing lines (plural); may serve several projects
+116	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+117	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+118	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+119	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+120	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+121	OK	Component matches sole buyer project of that component; subject consistent
+122	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+123	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+124	OK	Text cites the project financing contract number; subject consistent
+125	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+126	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+127	OK	Text names matching measure/project; subject consistent
+128	WRONG	nZEB studies are renovation/energy work; project is a digital General Urban Plan (C10-I4)
+129	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+130	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+131	OK	Text cites the project financing contract number; subject consistent
+132	OK	"Generic ""Servicii"" but PNRR-labelled and buyer has one project"
+133	OK	Text cites the project financing contract number; subject consistent
+134	OK	Text names matching measure/project; subject consistent
+135	OK	Text cites the project financing contract number; subject consistent
+136	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+137	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+138	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+139	WRONG	Medical container unit unrelated to public-space video monitoring project
+140	OK	Text cites the project financing contract number; subject consistent
+141	WRONG	Text cites project C10-I1.4-542 bike lane; linked project is ITS public transport
+142	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+143	OK	Small generic purchase, PNRR-labelled, buyer has one project
+144	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+145	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+146	OK	Component matches sole buyer project of that component; subject consistent
+147	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+148	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+149	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+150	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+151	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+152	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+153	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+154	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+155	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+156	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+157	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+158	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+159	OK	Cites project title and code C10-I1.2-951
+160	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+161	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+162	OK	Component matches sole buyer project of that component; subject consistent
+163	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+164	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+165	OK	Text cites the project financing contract number; subject consistent
+166	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+167	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+168	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+169	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+170	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+171	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+172	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+173	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+174	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+175	OK	Text cites the project financing contract number; subject consistent
+176	UNSURE	Feasibility study cites C10 I.2, I.3; may be other investments than this ITS project
+177	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+178	OK	Component matches sole buyer project of that component; subject consistent
+179	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+180	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+181	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+182	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+183	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+184	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+185	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+186	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+187	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+188	OK	Component matches sole buyer project of that component; subject consistent
+189	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
+190	OK	PNRR-labelled purchase, sole buyer project, subject consistent with project
