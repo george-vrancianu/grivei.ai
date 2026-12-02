@@ -1,0 +1,104 @@
+{
+ "contractor_rows": 9522,
+ "distinct_contractors": 4877,
+ "distinct_by_status": {
+  "confirmed": 3492,
+  "ambiguous": 380,
+  "none": 367,
+  "no_key": 236,
+  "foreign": 220,
+  "person": 182
+ },
+ "distinct_by_class": {
+  "org": 4361,
+  "foreign": 220,
+  "person_shaped": 182,
+  "person_form": 100,
+  "public": 13,
+  "empty": 1
+ },
+ "headline_confirmed_share": 71.6,
+ "confirmed_share_excl_person_foreign": 78.0,
+ "basis_of_confirmed": {
+  "exact name+form via onrc+seap": 2144,
+  "exact name+form via onrc": 1301,
+  "exact name+form via seap": 47
+ },
+ "per_prog": [
+  {
+   "prog": "PR-BI",
+   "rows": 247,
+   "distinct": 99,
+   "confirmed": 48,
+   "share": 48.5,
+   "ambiguous": 9,
+   "none": 32,
+   "no_key": 5,
+   "person": 3,
+   "foreign": 2,
+   "value_share": null
+  },
+  {
+   "prog": "PR-NE",
+   "rows": 3876,
+   "distinct": 2004,
+   "confirmed": 1604,
+   "share": 80.0,
+   "ambiguous": 183,
+   "none": 56,
+   "no_key": 41,
+   "person": 31,
+   "foreign": 89,
+   "value_share": null
+  },
+  {
+   "prog": "PR-SM",
+   "rows": 955,
+   "distinct": 731,
+   "confirmed": 482,
+   "share": 65.9,
+   "ambiguous": 47,
+   "none": 98,
+   "no_key": 24,
+   "person": 39,
+   "foreign": 41,
+   "value_share": null
+  },
+  {
+   "prog": "PR-SVO",
+   "rows": 4444,
+   "distinct": 2482,
+   "confirmed": 1736,
+   "share": 69.9,
+   "ambiguous": 177,
+   "none": 186,
+   "no_key": 166,
+   "person": 111,
+   "foreign": 106,
+   "value_share": null
+  }
+ ],
+ "value_weighted_share": null,
+ "value_rows": 0,
+ "beneficiaries_distinct": 5759,
+ "beneficiaries_by_status": {
+  "confirmed": 4863,
+  "none": 782,
+  "person": 56,
+  "no_key": 42,
+  "ambiguous": 16
+ },
+ "beneficiaries_confirmed_share": 84.4,
+ "beneficiaries_by_class_confirmed": {
+  "empty": "0/1",
+  "foreign": "2/4",
+  "org": "3401/3811",
+  "person_form": "1/1",
+  "person_shaped": "39/95",
+  "public": "1420/1847"
+ },
+ "confirmed_pairs_with_confirmed_beneficiary": 5176,
+ "pairs_already_seap_supplier_of_beneficiary": 1322,
+ "pairs_already_seap_share": 25.5,
+ "confirmed_contractors_any_seap_supplier_share": 79.8
+}
